@@ -27,7 +27,6 @@
       "video"
       "audio"
       "game"
-      "networkmanager"
       "wheel" # Enable ‘sudo’ for the user.
     ];
   };

@@ -17,7 +17,7 @@
     # Emacs Head
     emacs-overlay = {
       # for build error avoidance. It seems that Emacs's mirror has some problems
-      url = "github:nix-community/emacs-overlay?rev=5f89a3fb5e254719f7d3023f1bcf07d35e6f51f1";
+      url = "github:nix-community/emacs-overlay?rev=5a8ea8fc226941b5f34686bdd78e9bf4e97795c0";
       # url = "github:nix-community/emacs-overlay";
       inputs.nixpkgs.follows = "nixpkgs";
     };

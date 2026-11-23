@@ -10,7 +10,7 @@
   ...
 }:
 let
-  linuxKernel = pkgs.linuxKernel.packages.linux_7_2;
+  linuxKernel = pkgs.linuxKernel.packages.linux_7_3;
 in
 {
   imports = [
@@ -100,7 +100,6 @@ in
   services.pipewire = {
     enable = true;
     pulse.enable = true;
-    jack.enable = true;
   };
 
   # use all firmware
