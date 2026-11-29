@@ -48,6 +48,7 @@ in
 
       # agent
       opencode
+      claude-agent-acp
     ]
     ++ [
       mypkgs.lsp-proxy
