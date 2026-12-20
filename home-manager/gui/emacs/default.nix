@@ -7,7 +7,7 @@
 let
   my-dot-emacs = fetchGit {
     url = "https://github.com/derui/dot.emacs.d";
-    rev = "ab6e63591d0064f91a63cd3fe256ed8a63039d0f";
+    rev = "2ad1c5cd275dd3cb91cad11e6d7d5869b6cb9a4a";
   };
 
   # temporary avoid broken parser
