@@ -9,7 +9,6 @@ pkgs: {
   plemoljp = pkgs.callPackage ./plemoljp.nix { };
   tuna-lv2 = pkgs.callPackage ./tuna-lv2.nix { };
   explex = pkgs.callPackage ./explex.nix { };
-  lsp-proxy = pkgs.callPackage ./lsp-proxy.nix { };
   claude-code = pkgs.callPackage ./claude-code.nix { };
   github-copilot-cli = pkgs.callPackage ./github-copilot-cli.nix { };
 }

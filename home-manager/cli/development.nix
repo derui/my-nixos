@@ -51,7 +51,6 @@ in
       claude-agent-acp
     ]
     ++ [
-      mypkgs.lsp-proxy
       mypkgs.claude-code
       mypkgs.github-copilot-cli
     ];
